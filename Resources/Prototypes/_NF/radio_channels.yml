@@ -1,7 +1,7 @@
 - type: radioChannel
   id: Traffic
   name: chat-radio-traffic
-  keycode: 'д'
+  keycode: 'd'
   frequency: 1022
   color: "#c6cc33"
   maxRange: 750
@@ -9,13 +9,13 @@
 - type: radioChannel
   id: Nfsd
   name: chat-radio-nfsd
-  keycode: 'г'
+  keycode: 's'
   frequency: 1023
   color: "#ffa71a"
 
 - type: radioChannel
   id: Greeting
   name: chat-radio-greeting
-  keycode: 'п'
+  keycode: 'r'
   frequency: 1024
   color: "#ff4fdf"
